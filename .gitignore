@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IBM Quantum credentials
+.qiskit/
+qiskit-ibm.json
+apikey.json
+*apikey*.json
+credentials.json
+secrets.json
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Visual Studio Code
+.vscode
